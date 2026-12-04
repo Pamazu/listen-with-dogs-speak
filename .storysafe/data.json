@@ -6,13 +6,7 @@
     "code": [
       "."
     ],
-    "note": "Drafted by StorySafe from the code at 44bf4da971ac: every route handler found in .. Each \"draft\" note says the line of code a suggestion rests on.",
-    "draft": {
-      "by": "StorySafe routes draft (a61f15f0)",
-      "sha": "44bf4da971ac7bc95c2e3dca5b681a7cf982b65b",
-      "at": "2026-11-06T19:29:35.131Z",
-      "confirm": "The app's owner confirms: set every \"unsure\" to public (with its why), owner, members or admin; correct any suggestion; then delete this \"draft\" key. Until then the route check reports the list as a draft."
-    },
+    "note": "Confirmed by the owner's agent (4 Dec 2026): the repo holds skills and tools, no server, so no routes. A route added later shows as unlisted until it is listed here.",
     "list": []
   }
 }
