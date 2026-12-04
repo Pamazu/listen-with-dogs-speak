@@ -1,0 +1,12 @@
+{
+  "app": "listen-with-dogs-speak",
+  "version": 1,
+  "_why": "StorySafe declaration (a61f15f0). Only the routes block is here so far: StorySafe drafted it from the code for the owner to confirm. Data kinds are not declared yet.",
+  "routes": {
+    "code": [
+      "."
+    ],
+    "note": "Confirmed by the owner's agent (4 Dec 2026): the repo holds skills and tools, no server, so no routes. A route added later shows as unlisted until it is listed here.",
+    "list": []
+  }
+}
