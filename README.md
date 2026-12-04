@@ -1,6 +1,6 @@
-# Listen with Dogs Speak
+# Listen When Dogs Speak
 
-AI video generation for *Listen with Dogs Speak*: short clips where dogs talk.
+AI video generation for *Listen When Dogs Speak*: short clips where dogs talk.
 
 This repo holds everything a clip needs to be made again: the reference images of each dog,
 the locations, the exact prompt that was run, the voice lines, and the takes we chose.
